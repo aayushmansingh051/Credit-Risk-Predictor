@@ -22,6 +22,7 @@
 
 **RiskLens** pairs a **FastAPI** ML inference backend with a dark-themed **React + Vite** multi-step assessment interface (*Personal → Financial → Credit History → Loan Details*). Given borrower profile and loan parameters, the API engineers key risk ratios, runs inference against a serialized model + scaler artifact (`credit_risk.joblib`), maps the log-odds (logit) to a **300–900** credit score, and returns a risk tier.
 
+LIVE DEMO:-https://credit-risk-predictor-9.onrender.com/
 ---
 
 ## Model Performance
